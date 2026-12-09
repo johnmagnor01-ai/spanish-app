@@ -510,196 +510,6 @@ export const DECKS: Record<string, Deck> = {
       { es: 'El camarero le trae al hombre un vaso de agua.', en: 'The waiter brings the man a glass of water.', tip: 'Le = to him (the man). "Al hombre" clarifies. Direct object = un vaso de agua. Indirect object = al hombre.' },
       { es: 'No sé si me quiere hablar / quiere hablarme.', en: "I don't know if he wants to talk to me.", tip: 'Again both positions work. Me quiere hablar or quiere hablarme — same meaning. Pick one and be consistent.' },
     ]
-  }
-}
-
-interface Scenario {
-  title: string
-  topic: string
-  opener: { es: string; en: string }
-  replies: { es: string; en: string }[]
-}
-
-export const SCENARIOS: Record<string, Scenario> = {
-  taco: {
-    title: '🌮 Taco Stand',
-    topic: 'travel',
-    opener: { es: '¡Buenas! ¿Qué le pongo?', en: 'Hey there! What can I get you?' },
-    replies: [
-      { es: '¿Con todo?', en: 'With everything on it?' },
-      { es: '¿Algo más?', en: 'Anything else?' },
-      { es: 'Son cuarenta pesos.', en: "That's forty pesos." },
-    ]
-  },
-  market: {
-    title: '🛒 Market Haggling',
-    topic: 'travel',
-    opener: { es: '¿Le puedo ayudar en algo?', en: 'Can I help you with something?' },
-    replies: [
-      { es: '¿Cuánto quiere pagar?', en: 'How much do you want to pay?' },
-      { es: 'Le dejo en ochenta.', en: "I'll give it to you for eighty." },
-      { es: 'Trato hecho.', en: 'Deal.' },
-    ]
-  },
-  doctor: {
-    title: '🏥 Doctor Visit',
-    topic: 'travel',
-    opener: { es: '¿Qué síntomas tiene?', en: 'What symptoms do you have?' },
-    replies: [
-      { es: '¿Desde cuándo se siente así?', en: 'How long have you been feeling this way?' },
-      { es: '¿Tiene alguna alergia?', en: 'Do you have any allergies?' },
-      { es: 'Le voy a recetar algo.', en: "I'm going to prescribe you something." },
-    ]
-  },
-  landlord: {
-    title: '🏠 Talking to Landlord',
-    topic: 'work',
-    opener: { es: 'Buenas tardes, ¿en qué le puedo ayudar?', en: 'Good afternoon, how can I help you?' },
-    replies: [
-      { es: '¿De qué tamaño necesita el departamento?', en: 'What size apartment do you need?' },
-      { es: 'El alquiler incluye agua y luz.', en: 'Rent includes water and electricity.' },
-      { es: '¿Cuándo puede mudarse?', en: 'When can you move in?' },
-    ]
-  },
-  uber: {
-    title: '🚗 Uber Driver',
-    topic: 'travel',
-    opener: { es: '¡Hola! ¿Va al centro, verdad?', en: "Hey! You're going downtown, right?" },
-    replies: [
-      { es: '¿De dónde es usted?', en: 'Where are you from?' },
-      { es: 'Hay mucho tráfico a esta hora.', en: 'There\'s a lot of traffic at this hour.' },
-      { es: 'Ya casi llegamos.', en: 'We\'re almost there.' },
-    ]
-  },
-  restaurant: {
-    title: '🍽️ Restaurant Order',
-    topic: 'travel',
-    opener: { es: 'Buenas noches, bienvenidos. ¿Qué van a querer?', en: 'Good evening, welcome. What will you have?' },
-    replies: [
-      { es: '¿Alguna alergia o restricción alimentaria?', en: 'Any allergies or dietary restrictions?' },
-      { es: '¿Se les ofrece algo de tomar?', en: 'Can I get you something to drink?' },
-      { es: 'El platillo del día es muy bueno.', en: "Today's special is very good." },
-    ]
-  },
-  pharmacy: {
-    title: '💊 Pharmacy',
-    topic: 'travel',
-    opener: { es: 'Buenas, ¿en qué le ayudo?', en: 'Hello, how can I help you?' },
-    replies: [
-      { es: '¿Tiene receta médica?', en: 'Do you have a prescription?' },
-      { es: '¿Es para adulto o para niño?', en: 'Is it for an adult or a child?' },
-      { es: 'Tómelo con las comidas.', en: 'Take it with meals.' },
-    ]
-  },
-  barbershop: {
-    title: '💈 Barbershop',
-    topic: 'daily',
-    opener: { es: '¿Cómo le vamos a dejar el cabello hoy?', en: 'How are we cutting your hair today?' },
-    replies: [
-      { es: '¿Qué número en los lados?', en: 'What number on the sides?' },
-      { es: '¿Le arreglamos la barba también?', en: 'Should we trim the beard too?' },
-      { es: 'Quedó muy bien, ¿verdad?', en: "It looks great, doesn't it?" },
-    ]
-  },
-  job_interview: {
-    title: '💼 Job Interview',
-    topic: 'work',
-    opener: { es: 'Mucho gusto, siéntese por favor. Cuénteme un poco sobre usted.', en: 'Nice to meet you, please sit down. Tell me a little about yourself.' },
-    replies: [
-      { es: '¿Cuál es su mayor fortaleza?', en: 'What is your greatest strength?' },
-      { es: '¿Por qué quiere trabajar con nosotros?', en: 'Why do you want to work with us?' },
-      { es: '¿Cuándo podría empezar?', en: 'When could you start?' },
-    ]
-  },
-  date: {
-    title: '☕ First Date',
-    topic: 'daily',
-    opener: { es: '¡Hola! Por fin te conozco en persona. ¿Cómo estás?', en: "Hi! I finally meet you in person. How are you?" },
-    replies: [
-      { es: '¿A qué te dedicas?', en: 'What do you do for work?' },
-      { es: '¿Qué haces en tu tiempo libre?', en: 'What do you do in your free time?' },
-      { es: 'Oye, la estoy pasando muy bien contigo.', en: "Hey, I'm having a really good time with you." },
-    ]
-  },
-  neighbors: {
-    title: '🏘️ Meeting the Neighbors',
-    topic: 'daily',
-    opener: { es: '¡Hola vecino! Apenas me acabo de mudar. Soy Carmen.', en: "Hi neighbor! I just moved in. I'm Carmen." },
-    replies: [
-      { es: '¿Cuánto tiempo llevas viviendo aquí?', en: 'How long have you been living here?' },
-      { es: 'El barrio es muy tranquilo, ya verás.', en: "The neighborhood is very quiet, you'll see." },
-      { es: 'Si necesitas algo, aquí estamos.', en: 'If you need anything, we\'re here.' },
-    ]
-  },
-  lost: {
-    title: '🗺️ Asking for Directions',
-    topic: 'travel',
-    opener: { es: 'Disculpe, ¿me puede ayudar? Estoy un poco perdido.', en: 'Excuse me, can you help me? I\'m a little lost.' },
-    replies: [
-      { es: '¿Adónde quiere ir?', en: 'Where are you trying to go?' },
-      { es: 'Doble a la derecha en el semáforo.', en: 'Turn right at the traffic light.' },
-      { es: 'Está a unas tres cuadras de aquí.', en: "It's about three blocks from here." },
-    ]
-  },
-  gym: {
-    title: '🏋️ At the Gym',
-    topic: 'daily',
-    opener: { es: '¿Vas a usar esa máquina o te la puedo robar?', en: 'Are you using that machine or can I steal it?' },
-    replies: [
-      { es: '¿Cuánto tiempo llevas entrenando?', en: 'How long have you been training?' },
-      { es: '¿Qué suplementos tomas?', en: 'What supplements do you take?' },
-      { es: 'Mañana me van a doler los músculos.', en: 'My muscles are going to hurt tomorrow.' },
-    ]
-  },
-  friend_plans: {
-    title: '📱 Making Plans with a Friend',
-    topic: 'daily',
-    opener: { es: '¡Oye! ¿Qué vas a hacer este fin de semana?', en: 'Hey! What are you doing this weekend?' },
-    replies: [
-      { es: '¿Te late ir al concierto el sábado?', en: 'You down to go to the concert Saturday?' },
-      { es: 'Podemos ir a comer algo después.', en: 'We can go eat something after.' },
-      { es: '¡Ándale! Nos vemos allá.', en: "Let's go! See you there." },
-    ]
-  },
-  complaint: {
-    title: '😤 Complaining at a Hotel',
-    topic: 'travel',
-    opener: { es: 'Buenas noches, ¿en qué le puedo servir?', en: 'Good evening, how can I help you?' },
-    replies: [
-      { es: 'Le pido una disculpa, señor.', en: "I apologize, sir." },
-      { es: 'De inmediato le mandamos a alguien.', en: "We'll send someone right away." },
-      { es: 'Le vamos a cambiar de habitación sin costo.', en: "We'll move you to a different room at no charge." },
-    ]
-  },
-  small_talk: {
-    title: '☀️ Small Talk (Weather / Weekend)',
-    topic: 'daily',
-    opener: { es: '¡Qué calor hace hoy, no? ¿Cómo estuvo tu fin de semana?', en: "It's so hot today, right? How was your weekend?" },
-    replies: [
-      { es: '¿Y tú qué hiciste?', en: 'What did you do?' },
-      { es: 'Yo fui a ver a mi familia.', en: 'I went to see my family.' },
-      { es: 'Esta semana viene lloviendo.', en: 'It\'s been rainy this week.' },
-    ]
-  },
-  arguing: {
-    title: '😠 Disagreement with a Friend',
-    topic: 'daily',
-    opener: { es: 'Oye, necesito hablar contigo sobre algo que me molestó.', en: 'Hey, I need to talk to you about something that bothered me.' },
-    replies: [
-      { es: 'No era mi intención hacerte sentir así.', en: "It wasn't my intention to make you feel that way." },
-      { es: 'Entiendo tu punto, pero yo lo vi diferente.', en: 'I understand your point, but I saw it differently.' },
-      { es: 'Creo que nos malentendimos.', en: 'I think we misunderstood each other.' },
-    ]
-  },
-  shopping_clothes: {
-    title: '👕 Clothes Shopping',
-    topic: 'travel',
-    opener: { es: '¡Hola! ¿Busca algo en especial?', en: 'Hi! Are you looking for something specific?' },
-    replies: [
-      { es: '¿Qué talla usa?', en: 'What size do you wear?' },
-      { es: 'Tenemos ese mismo modelo en azul también.', en: 'We have that same style in blue too.' },
-      { es: 'El probador está al fondo a la derecha.', en: 'The fitting room is in the back to the right.' },
-    ]
   },
   vocab_sala: {
     label: 'Vocab: La Sala / El Dormitorio',
@@ -911,6 +721,286 @@ export const SCENARIOS: Record<string, Scenario> = {
       { es: 'yo subí', en: 'I went up / I climbed', tip: 'Subir → subí / subió. Regular -IR. Subí las escaleras = I went up the stairs.' },
       { es: 'nosotros hablamos', en: 'we spoke (-AR, nosotros)', tip: '-AR nosotros is the SAME in present and preterite! Context tells you which. Hablamos ayer = we spoke yesterday.' },
       { es: 'nosotros comimos', en: 'we ate (-ER, nosotros)', tip: '-ER/-IR nosotros: -imos. Comimos, vivimos, escribimos. The -imos ending only appears in past.' },
+    ]
+  },
+  vocab_navidad: {
+    label: 'Vocab: La Navidad',
+    color: '#dc2626',
+    source: 'Visual Dictionary',
+    items: [
+      { es: 'el belén / el pesebre', en: 'the nativity scene', tip: 'Belén = Bethlehem. In Spain it is el belén; in Latin America you will hear el pesebre or el nacimiento.' },
+      { es: 'los Reyes Magos', en: 'the Three Wise Men', tip: 'They bring the gifts on January 6 in Spain and Mexico (el Día de Reyes). Magos = wise men / magi.' },
+      { es: 'la carta a los Reyes Magos', en: 'the letter to the Three Wise Men', tip: 'Kids write their wish list, like writing to Santa. Escribir una carta a... = to write a letter to...' },
+      { es: 'los regalos', en: 'the gifts / presents', tip: 'Regalar = to give a gift. Hacer un regalo = to give a present. Dar un regalo works too.' },
+      { es: 'Nochebuena (24 de diciembre)', en: 'Christmas Eve', tip: 'Noche + buena = "good night". One word. The big family dinner happens on the 24th, not the 25th.' },
+      { es: 'Navidad (25 de diciembre)', en: 'Christmas Day', tip: 'Feliz Navidad. Navidades (plural) = the whole Christmas season. Pasar las Navidades con la familia.' },
+      { es: 'Nochevieja (31 de diciembre)', en: "New Year's Eve", tip: 'Noche + vieja = "old night" (the old year ends). Mirror of Nochebuena. In Mexico also called Fin de Año.' },
+      { es: 'Año Nuevo (1 de enero)', en: "New Year's Day", tip: 'Feliz Año Nuevo. Año Nuevo, vida nueva = New year, new life.' },
+      { es: 'el turrón', en: 'nougat (almond candy)', tip: 'A Spanish Christmas sweet made with almonds and honey. You will see it in every supermarket in December.' },
+      { es: 'el roscón de reyes', en: "King's cake", tip: 'Ring-shaped cake eaten on January 6. A small figure is hidden inside, and whoever finds it is lucky.' },
+      { es: 'el cava', en: 'Spanish sparkling wine', tip: 'Spain\'s answer to champagne. Brindar con cava = to toast with cava. In Latin America people usually say champán or sidra instead.' },
+      { es: 'los villancicos', en: 'Christmas carols', tip: 'Cantar villancicos = to sing carols. Singular: el villancico.' },
+      { es: 'el acebo', en: 'holly', tip: 'The green leaves with red berries. A classic Christmas decoration.' },
+      { es: 'el árbol de Navidad', en: 'the Christmas tree', tip: 'Árbol is masculine. Armar / decorar el árbol = to put up / decorate the tree.' },
+      { es: 'Papá Noel', en: 'Santa Claus', tip: 'Noel comes from the French for Christmas. Spain and much of Latin America say Papá Noel. Mexico also says Santa Claus.' },
+      { es: 'las doce uvas', en: 'the twelve grapes', tip: 'Eaten one per chime at midnight on Nochevieja for good luck all year. Comer las doce uvas.' },
+      { es: 'la guirnalda', en: 'the garland / wreath', tip: 'Decorative ring hung on doors and walls. Also means a string of decorations.' },
+      { es: 'las luces navideñas', en: 'Christmas lights', tip: 'Navideño / navideña = Christmas (adjective). Adornos navideños = Christmas decorations.' },
+      { es: 'el trineo', en: 'the sleigh', tip: 'Santa\'s sleigh. Un trineo tirado por renos = a sleigh pulled by reindeer.' },
+      { es: 'el muñeco de nieve', en: 'the snowman', tip: 'Muñeco = doll / figure, nieve = snow. Hacer un muñeco de nieve = to build a snowman.' },
+    ]
+  },
+  vocab_navidad_mexico: {
+    label: 'Vocab: Navidad en México',
+    color: '#16a34a',
+    source: 'Visual Dictionary',
+    items: [
+      { es: 'la Nochebuena', en: 'Christmas Eve', tip: 'In Mexico this is the main celebration, with dinner, family and often midnight mass.' },
+      { es: 'el nacimiento', en: 'the nativity scene', tip: 'In Mexico, nacimiento is the standard word. Poner el nacimiento = to set up the nativity scene.' },
+      { es: 'la posada', en: 'Las Posadas (procession)', tip: 'Nine nights before Christmas (Dec 16-24). Neighbors re-enact Mary and Joseph looking for lodging. Posada also means inn.' },
+      { es: 'el ponche', en: 'Christmas fruit punch (hot)', tip: 'Served hot with fruit, cinnamon and sugarcane. Ponche navideño. Not the same as a cold party punch.' },
+      { es: 'el aguinaldo', en: 'Christmas bonus', tip: 'By law, Mexican employers must pay it before December 20. Recibir el aguinaldo = to get your bonus.' },
+      { es: 'el turrón', en: 'nougat', tip: 'More Spanish than Mexican, but you will see it in December.' },
+      { es: 'la corona de Adviento', en: 'Advent wreath', tip: 'Four candles, one lit each Sunday before Christmas. Adviento = Advent.' },
+      { es: 'el bastón de caramelo', en: 'candy cane', tip: 'Bastón = cane / walking stick. Caramelo = candy.' },
+      { es: 'la Misa de Gallo', en: 'Midnight Mass', tip: 'The mass on Christmas Eve at midnight. Gallo = rooster, because the rooster supposedly crowed the night Jesus was born.' },
+    ]
+  },
+  nochevieja_mundo: {
+    label: 'Nochevieja en el mundo hispánico',
+    color: '#0ea5e9',
+    source: 'Reading: La Nochevieja',
+    items: [
+      { es: 'Los españoles comen doce uvas al ritmo de las doce campanadas.', en: 'Spaniards eat twelve grapes to the beat of the twelve chimes.', tip: 'Campanada = a chime of the bell. Whoever finishes without choking (atragantarse) will have luck for the next twelve months.' },
+      { es: 'En Argentina queman muñecos para despedir el año.', en: 'In Argentina they burn dolls to say goodbye to the year.', tip: 'Despedir = to see off / say goodbye to. A purifying rite (un rito purificador) to get rid of everything bad (deshacerse de todo lo malo).' },
+      { es: 'Los colombianos reciben la medianoche de pie.', en: 'Colombians welcome midnight standing up.', tip: 'De pie = standing. Done for luck and health (suerte y salud). Also: dar un portazo = slam the door to keep bad spirits out.' },
+      { es: 'Besar a una persona del sexo opuesto para obtener buena fortuna.', en: 'Kiss someone of the opposite sex to get good fortune.', tip: 'Obtener = to get / obtain. Another Colombian superstition (agüero) for midnight.' },
+      { es: 'Los mexicanos barren la casa esa noche.', en: 'Mexicans sweep the house that night.', tip: 'Barrer = to sweep. So that the new year brings only "clean" luck (suerte limpia). Para que + subjunctive: para que traiga.' },
+      { es: 'Pasearse con una maleta favorecerá los viajes.', en: 'Walking around with a suitcase will favor trips.', tip: 'Future tense! Favorecerá = will favor. Pasearse con una maleta = to walk around with a suitcase at midnight.' },
+      { es: 'Llevar ropa interior roja para encontrar el amor.', en: 'Wear red underwear to find love.', tip: 'Ropa interior = underwear. Rojo = love, amarillo = money and luck (in Peru and Mexico). Very common.' },
+      { es: 'Los venezolanos preparan la hallaca.', en: 'Venezuelans prepare the hallaca.', tip: 'A special dish like a tamal wrapped in a leaf. Symbol of good luck for the coming year.' },
+      { es: 'Escriben los deseos en una carta y la queman.', en: 'They write wishes in a letter and burn it.', tip: 'Deseo = wish. Quemar = to burn. Done in Venezuela so that nobody else can read it (nadie más pueda leerla).' },
+      { es: 'En Perú se usa ropa interior amarilla para atraer la buena suerte.', en: 'In Peru they wear yellow underwear to attract good luck.', tip: 'Prendas íntimas = intimate clothing. Atraer = to attract. Yellow = good luck and money.' },
+      { es: 'El muñeco representa lo viejo, lo que se quedó atrás.', en: 'The doll represents the old, what was left behind.', tip: 'Lo viejo = the old (thing). Lo que se quedó atrás = what stayed behind. Su quema significa su fin = its burning means its end.' },
+      { es: 'Se pueden escuchar los estallidos de cohetes.', en: 'You can hear the explosions of fireworks.', tip: 'Cohete = firework rocket. Estallido = bang / burst. Brindis de champán o de sidra = toasts with champagne or cider.' },
+    ]
+  },
+  conectores_escritura: {
+    label: 'Writing Connectors (Conectores)',
+    color: '#f59e0b',
+    source: 'Writing Assignment',
+    items: [
+      { es: 'Para empezar,', en: 'To begin with,', tip: 'Use it to open your text or paragraph. Para empezar, me gustaría pasar la Nochebuena con mi familia.' },
+      { es: 'Primero', en: 'First', tip: 'Start of a sequence. Primero prepararé la cena. Followed by luego / después.' },
+      { es: 'Luego', en: 'Then', tip: 'Next step in a sequence. Luego iremos a la misa.' },
+      { es: 'Después', en: 'After that / afterwards', tip: 'Also next step. Después de la cena = after dinner. Después de + infinitive: después de comer.' },
+      { es: 'Mientras tanto,', en: 'Meanwhile,', tip: 'Two things at once. Mientras tanto, mi familia preparará los postres.' },
+      { es: 'Por último,', en: 'Finally,', tip: 'Last item in a list. Por último, brindaremos con cava.' },
+      { es: 'Además,', en: 'Besides / what is more,', tip: 'Adds another reason or idea. Además, me encanta la comida.' },
+      { es: 'También', en: 'Also', tip: 'Adds something similar. También quiero viajar. Goes before the verb or at the end.' },
+      { es: 'Además de + noun', en: 'In addition to', tip: 'Además de la cena, haremos un brindis. Needs a noun or an infinitive after it.' },
+      { es: 'Por ejemplo,', en: 'For example,', tip: 'Introduces an example. Mantendré una tradición, por ejemplo, comer las doce uvas.' },
+      { es: 'Sobre todo', en: 'Especially / above all', tip: 'Highlights the most important thing. Me gusta la Navidad, sobre todo la comida.' },
+      { es: 'En cambio,', en: 'In contrast / on the other hand,', tip: 'Compares two different things. La Nochebuena es tranquila; en cambio, la Nochevieja es una fiesta.' },
+      { es: 'Sin embargo,', en: 'However,', tip: 'Contrasts or adds a surprise. More formal than pero. Always followed by a comma.' },
+      { es: 'Aunque + verb', en: 'Although / even though', tip: 'Aunque hace frío, saldremos. Aunque + subjunctive when it is uncertain: aunque llueva = even if it rains.' },
+      { es: 'A diferencia de + noun', en: 'Unlike', tip: 'A diferencia de la Nochebuena, la Nochevieja es con amigos. Needs a noun or pronoun after it.' },
+      { es: 'Al igual que + noun', en: 'Just like', tip: 'Al igual que mi familia, yo prefiero cenar en casa. Same idea as igual que.' },
+      { es: 'Porque', en: 'Because', tip: 'Gives the reason and goes in the middle: Voy porque quiero. Do not start a sentence with it.' },
+      { es: 'Ya que', en: 'Since / given that', tip: 'Like porque but slightly more formal. Ya que tendré vacaciones, viajaré.' },
+      { es: 'Por eso,', en: "That's why,", tip: 'Gives the result. Me encanta mi familia. Por eso, viajaré a verlos.' },
+      { es: 'Así que', en: 'So', tip: 'Gives the result, a bit more casual than por eso. Tengo tiempo, así que iré.' },
+      { es: 'Por esa razón,', en: 'For that reason,', tip: 'A formal version of por eso. Good to use once in an essay.' },
+    ]
+  }
+}
+
+interface Scenario {
+  title: string
+  topic: string
+  opener: { es: string; en: string }
+  replies: { es: string; en: string }[]
+}
+
+export const SCENARIOS: Record<string, Scenario> = {
+  taco: {
+    title: '🌮 Taco Stand',
+    topic: 'travel',
+    opener: { es: '¡Buenas! ¿Qué le pongo?', en: 'Hey there! What can I get you?' },
+    replies: [
+      { es: '¿Con todo?', en: 'With everything on it?' },
+      { es: '¿Algo más?', en: 'Anything else?' },
+      { es: 'Son cuarenta pesos.', en: "That's forty pesos." },
+    ]
+  },
+  market: {
+    title: '🛒 Market Haggling',
+    topic: 'travel',
+    opener: { es: '¿Le puedo ayudar en algo?', en: 'Can I help you with something?' },
+    replies: [
+      { es: '¿Cuánto quiere pagar?', en: 'How much do you want to pay?' },
+      { es: 'Le dejo en ochenta.', en: "I'll give it to you for eighty." },
+      { es: 'Trato hecho.', en: 'Deal.' },
+    ]
+  },
+  doctor: {
+    title: '🏥 Doctor Visit',
+    topic: 'travel',
+    opener: { es: '¿Qué síntomas tiene?', en: 'What symptoms do you have?' },
+    replies: [
+      { es: '¿Desde cuándo se siente así?', en: 'How long have you been feeling this way?' },
+      { es: '¿Tiene alguna alergia?', en: 'Do you have any allergies?' },
+      { es: 'Le voy a recetar algo.', en: "I'm going to prescribe you something." },
+    ]
+  },
+  landlord: {
+    title: '🏠 Talking to Landlord',
+    topic: 'work',
+    opener: { es: 'Buenas tardes, ¿en qué le puedo ayudar?', en: 'Good afternoon, how can I help you?' },
+    replies: [
+      { es: '¿De qué tamaño necesita el departamento?', en: 'What size apartment do you need?' },
+      { es: 'El alquiler incluye agua y luz.', en: 'Rent includes water and electricity.' },
+      { es: '¿Cuándo puede mudarse?', en: 'When can you move in?' },
+    ]
+  },
+  uber: {
+    title: '🚗 Uber Driver',
+    topic: 'travel',
+    opener: { es: '¡Hola! ¿Va al centro, verdad?', en: "Hey! You're going downtown, right?" },
+    replies: [
+      { es: '¿De dónde es usted?', en: 'Where are you from?' },
+      { es: 'Hay mucho tráfico a esta hora.', en: 'There\'s a lot of traffic at this hour.' },
+      { es: 'Ya casi llegamos.', en: 'We\'re almost there.' },
+    ]
+  },
+  restaurant: {
+    title: '🍽️ Restaurant Order',
+    topic: 'travel',
+    opener: { es: 'Buenas noches, bienvenidos. ¿Qué van a querer?', en: 'Good evening, welcome. What will you have?' },
+    replies: [
+      { es: '¿Alguna alergia o restricción alimentaria?', en: 'Any allergies or dietary restrictions?' },
+      { es: '¿Se les ofrece algo de tomar?', en: 'Can I get you something to drink?' },
+      { es: 'El platillo del día es muy bueno.', en: "Today's special is very good." },
+    ]
+  },
+  pharmacy: {
+    title: '💊 Pharmacy',
+    topic: 'travel',
+    opener: { es: 'Buenas, ¿en qué le ayudo?', en: 'Hello, how can I help you?' },
+    replies: [
+      { es: '¿Tiene receta médica?', en: 'Do you have a prescription?' },
+      { es: '¿Es para adulto o para niño?', en: 'Is it for an adult or a child?' },
+      { es: 'Tómelo con las comidas.', en: 'Take it with meals.' },
+    ]
+  },
+  barbershop: {
+    title: '💈 Barbershop',
+    topic: 'daily',
+    opener: { es: '¿Cómo le vamos a dejar el cabello hoy?', en: 'How are we cutting your hair today?' },
+    replies: [
+      { es: '¿Qué número en los lados?', en: 'What number on the sides?' },
+      { es: '¿Le arreglamos la barba también?', en: 'Should we trim the beard too?' },
+      { es: 'Quedó muy bien, ¿verdad?', en: "It looks great, doesn't it?" },
+    ]
+  },
+  job_interview: {
+    title: '💼 Job Interview',
+    topic: 'work',
+    opener: { es: 'Mucho gusto, siéntese por favor. Cuénteme un poco sobre usted.', en: 'Nice to meet you, please sit down. Tell me a little about yourself.' },
+    replies: [
+      { es: '¿Cuál es su mayor fortaleza?', en: 'What is your greatest strength?' },
+      { es: '¿Por qué quiere trabajar con nosotros?', en: 'Why do you want to work with us?' },
+      { es: '¿Cuándo podría empezar?', en: 'When could you start?' },
+    ]
+  },
+  date: {
+    title: '☕ First Date',
+    topic: 'daily',
+    opener: { es: '¡Hola! Por fin te conozco en persona. ¿Cómo estás?', en: "Hi! I finally meet you in person. How are you?" },
+    replies: [
+      { es: '¿A qué te dedicas?', en: 'What do you do for work?' },
+      { es: '¿Qué haces en tu tiempo libre?', en: 'What do you do in your free time?' },
+      { es: 'Oye, la estoy pasando muy bien contigo.', en: "Hey, I'm having a really good time with you." },
+    ]
+  },
+  neighbors: {
+    title: '🏘️ Meeting the Neighbors',
+    topic: 'daily',
+    opener: { es: '¡Hola vecino! Apenas me acabo de mudar. Soy Carmen.', en: "Hi neighbor! I just moved in. I'm Carmen." },
+    replies: [
+      { es: '¿Cuánto tiempo llevas viviendo aquí?', en: 'How long have you been living here?' },
+      { es: 'El barrio es muy tranquilo, ya verás.', en: "The neighborhood is very quiet, you'll see." },
+      { es: 'Si necesitas algo, aquí estamos.', en: 'If you need anything, we\'re here.' },
+    ]
+  },
+  lost: {
+    title: '🗺️ Asking for Directions',
+    topic: 'travel',
+    opener: { es: 'Disculpe, ¿me puede ayudar? Estoy un poco perdido.', en: 'Excuse me, can you help me? I\'m a little lost.' },
+    replies: [
+      { es: '¿Adónde quiere ir?', en: 'Where are you trying to go?' },
+      { es: 'Doble a la derecha en el semáforo.', en: 'Turn right at the traffic light.' },
+      { es: 'Está a unas tres cuadras de aquí.', en: "It's about three blocks from here." },
+    ]
+  },
+  gym: {
+    title: '🏋️ At the Gym',
+    topic: 'daily',
+    opener: { es: '¿Vas a usar esa máquina o te la puedo robar?', en: 'Are you using that machine or can I steal it?' },
+    replies: [
+      { es: '¿Cuánto tiempo llevas entrenando?', en: 'How long have you been training?' },
+      { es: '¿Qué suplementos tomas?', en: 'What supplements do you take?' },
+      { es: 'Mañana me van a doler los músculos.', en: 'My muscles are going to hurt tomorrow.' },
+    ]
+  },
+  friend_plans: {
+    title: '📱 Making Plans with a Friend',
+    topic: 'daily',
+    opener: { es: '¡Oye! ¿Qué vas a hacer este fin de semana?', en: 'Hey! What are you doing this weekend?' },
+    replies: [
+      { es: '¿Te late ir al concierto el sábado?', en: 'You down to go to the concert Saturday?' },
+      { es: 'Podemos ir a comer algo después.', en: 'We can go eat something after.' },
+      { es: '¡Ándale! Nos vemos allá.', en: "Let's go! See you there." },
+    ]
+  },
+  complaint: {
+    title: '😤 Complaining at a Hotel',
+    topic: 'travel',
+    opener: { es: 'Buenas noches, ¿en qué le puedo servir?', en: 'Good evening, how can I help you?' },
+    replies: [
+      { es: 'Le pido una disculpa, señor.', en: "I apologize, sir." },
+      { es: 'De inmediato le mandamos a alguien.', en: "We'll send someone right away." },
+      { es: 'Le vamos a cambiar de habitación sin costo.', en: "We'll move you to a different room at no charge." },
+    ]
+  },
+  small_talk: {
+    title: '☀️ Small Talk (Weather / Weekend)',
+    topic: 'daily',
+    opener: { es: '¡Qué calor hace hoy, no? ¿Cómo estuvo tu fin de semana?', en: "It's so hot today, right? How was your weekend?" },
+    replies: [
+      { es: '¿Y tú qué hiciste?', en: 'What did you do?' },
+      { es: 'Yo fui a ver a mi familia.', en: 'I went to see my family.' },
+      { es: 'Esta semana viene lloviendo.', en: 'It\'s been rainy this week.' },
+    ]
+  },
+  arguing: {
+    title: '😠 Disagreement with a Friend',
+    topic: 'daily',
+    opener: { es: 'Oye, necesito hablar contigo sobre algo que me molestó.', en: 'Hey, I need to talk to you about something that bothered me.' },
+    replies: [
+      { es: 'No era mi intención hacerte sentir así.', en: "It wasn't my intention to make you feel that way." },
+      { es: 'Entiendo tu punto, pero yo lo vi diferente.', en: 'I understand your point, but I saw it differently.' },
+      { es: 'Creo que nos malentendimos.', en: 'I think we misunderstood each other.' },
+    ]
+  },
+  shopping_clothes: {
+    title: '👕 Clothes Shopping',
+    topic: 'travel',
+    opener: { es: '¡Hola! ¿Busca algo en especial?', en: 'Hi! Are you looking for something specific?' },
+    replies: [
+      { es: '¿Qué talla usa?', en: 'What size do you wear?' },
+      { es: 'Tenemos ese mismo modelo en azul también.', en: 'We have that same style in blue too.' },
+      { es: 'El probador está al fondo a la derecha.', en: 'The fitting room is in the back to the right.' },
     ]
   },
   bank: {
