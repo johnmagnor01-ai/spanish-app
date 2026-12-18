@@ -812,6 +812,48 @@ export const DECKS: Record<string, Deck> = {
       { es: 'Así que', en: 'So', tip: 'Gives the result, a bit more casual than por eso. Tengo tiempo, así que iré.' },
       { es: 'Por esa razón,', en: 'For that reason,', tip: 'A formal version of por eso. Good to use once in an essay.' },
     ]
+  },
+  vocab_medio_ambiente: {
+    label: 'Vocab: El Medio Ambiente',
+    color: '#10b981',
+    source: 'Visual Dictionary (B1)',
+    items: [
+      { es: 'la polución / la contaminación', en: 'pollution', tip: 'Contaminación is the more common word in Mexico. La contaminación del aire = air pollution. The verb is contaminar.' },
+      { es: 'un terremoto', en: 'an earthquake', tip: 'In Mexico people also say un sismo or un temblor. Terremoto usually means a strong one. Mexico City has had famous terremotos.' },
+      { es: 'un huracán', en: 'a hurricane', tip: 'Almost the same as English. Stress the last syllable: hu-ra-CÁN. La temporada de huracanes = hurricane season.' },
+      { es: 'la ecología', en: 'ecology', tip: 'Ecología is the science. Ecológico = eco-friendly (bolsas ecológicas = eco bags).' },
+      { es: 'reducir / reutilizar / reciclar', en: 'reduce / reuse / recycle', tip: 'The three Rs, in this order. Reducir is irregular like conducir: yo reduzco. Reutilizar = re (again) + utilizar (to use).' },
+      { es: 'el reciclaje', en: 'recycling', tip: 'Noun. The verb is reciclar. El reciclaje de plástico = plastic recycling.' },
+      { es: 'un / una ecologista', en: 'an environmentalist', tip: 'Words ending in -ista are the same for men and women: el ecologista, la ecologista. Only the article changes.' },
+      { es: 'reciclar latas / botellas / pilas', en: 'to recycle cans / bottles / batteries', tip: 'Lata = can, botella = bottle, pila = small battery (AA). Batería is a bigger battery, like a phone or a car.' },
+      { es: 'un contenedor de plástico / vidrio / papel / cartón', en: 'a container for plastic / glass / paper / cardboard', tip: 'Contenedor = recycling bin. For a normal trash can in Mexico you say el bote de basura. Vidrio = glass (the material), un vaso = a drinking glass.' },
+      { es: 'cuidar / respetar / proteger / conservar el medio ambiente', en: 'to take care of / respect / protect / preserve the environment', tip: 'Four verbs that all take the same object. Medio ambiente is two words and masculine: el medio ambiente. Great for essays.' },
+      { es: 'la naturaleza', en: 'nature', tip: 'Cuidar la naturaleza = to take care of nature. Feminine, ends in -eza like la belleza and la tristeza.' },
+      { es: 'el cambio climático', en: 'climate change', tip: 'Cambio = change, climático = climate (adjective). The adjective goes after the noun: el cambio climático. Luchar contra el cambio climático.' },
+      { es: 'las energías alternativas', en: 'alternative energy', tip: 'Also called las energías renovables (renewable energy). Solar = la energía solar, wind = la energía eólica.' },
+    ]
+  },
+  vocab_paisaje: {
+    label: 'Vocab: La Naturaleza (Paisaje)',
+    color: '#0ea5e9',
+    source: 'Taller de Vocabulario',
+    items: [
+      { es: 'el árbol', en: 'the tree', tip: 'Masculine. Los árboles. The accent is on the first syllable: ÁR-bol. El árbol de Navidad = the Christmas tree.' },
+      { es: 'la flor', en: 'the flower', tip: 'Feminine even though it ends in -r. Las flores. Un ramo de flores = a bouquet.' },
+      { es: 'el mar', en: 'the sea', tip: 'Masculine: el mar. Poets sometimes say la mar, but in normal speech it is always el mar. Ir al mar = to go to the beach.' },
+      { es: 'la montaña', en: 'the mountain', tip: 'Feminine. In Mexico people also say el cerro for a hill or small mountain. Hacer senderismo en la montaña = to hike.' },
+      { es: 'el campo', en: 'the countryside / the field', tip: 'Vivir en el campo = to live in the countryside. The opposite is la ciudad. Also a sports field: el campo de fútbol.' },
+      { es: 'el cielo', en: 'the sky', tip: 'El cielo está despejado = the sky is clear. Also means heaven. Plural: los cielos is rare, use el cielo.' },
+      { es: 'el prado', en: 'the meadow', tip: 'A grassy field with flowers. Less common than campo, you will mostly read it in stories and songs.' },
+      { es: 'el lago', en: 'the lake', tip: 'Masculine. Do not confuse with el lado (the side). Un paseo en barca por el lago.' },
+      { es: 'el río', en: 'the river', tip: 'The accent on the í is needed, because it breaks the diphthong: rí-o. Cruzar el río = to cross the river.' },
+      { es: 'el sol', en: 'the sun', tip: 'Hace sol = it is sunny. Tomar el sol = to sunbathe. El sol sale / se pone = the sun rises / sets.' },
+      { es: 'la estrella', en: 'the star', tip: 'Feminine. Una noche llena de estrellas = a night full of stars. Also a famous person: una estrella de cine.' },
+      { es: 'la luna', en: 'the moon', tip: 'Feminine: la luna. La luna llena = full moon. Luna de miel = honeymoon.' },
+      { es: 'el bosque', en: 'the forest', tip: 'Bosque is a forest with trees you can walk through. Selva is a jungle, and arboleda is a small grove.' },
+      { es: 'la colina', en: 'the hill', tip: 'Smaller than una montaña. In Mexico you will also hear el cerro. Subir la colina = to climb the hill.' },
+      { es: 'la isla', en: 'the island', tip: 'The s is silent in some accents, but you always write it. Una isla desierta = a desert island. Las Islas Galápagos.' },
+    ]
   }
 }
 
