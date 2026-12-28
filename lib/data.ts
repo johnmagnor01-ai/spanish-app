@@ -854,6 +854,29 @@ export const DECKS: Record<string, Deck> = {
       { es: 'la colina', en: 'the hill', tip: 'Smaller than una montaña. In Mexico you will also hear el cerro. Subir la colina = to climb the hill.' },
       { es: 'la isla', en: 'the island', tip: 'The s is silent in some accents, but you always write it. Una isla desierta = a desert island. Las Islas Galápagos.' },
     ]
+  },
+  vocab_clase_dic28: {
+    label: 'Vocab: Clase con Maricielo (28 dic)',
+    color: '#f59e0b',
+    source: 'Preply lesson',
+    items: [
+      { es: 'tendría', en: 'I / he / she would have', tip: 'Conditional of tener. Irregular stem tendr- (same stem as the future: tendré). Then -ía: tendría, tendrías, tendría, tendríamos, tendrían.' },
+      { es: 'el atasco', en: 'the traffic jam', tip: 'Atasco is used more in Spain. In Mexico people usually say el tráfico or el embotellamiento. Hay mucho tráfico = there is a lot of traffic.' },
+      { es: 'el clima', en: 'the weather / the climate', tip: 'Masculine even though it ends in -a, like el mapa and el día. Always el clima, never la clima. ¿Cómo está el clima hoy?' },
+      { es: '¿Qué harías si fueras el alcalde?', en: 'What would you do if you were the mayor?', tip: 'Si + imperfect subjunctive (fueras) -> conditional (harías). Hacer has the irregular stem har-. Alcalde ends in -lde (one l before the d).' },
+      { es: 'se convierta', en: '(that) it becomes / turns into', tip: 'Present subjunctive of convertirse (e -> ie): se convierta. Use it after ojalá, quiero que, espero que. Ojalá se convierta en realidad.' },
+      { es: 'Yo anularía eso', en: 'I would cancel / annul that', tip: 'Anular = to cancel, void or annul. Present: anulo eso. Conditional (would): anularía. Future (will): lo anularé. Pick the tense that matches the English.' },
+      { es: 'Está saludando.', en: 'He / she is greeting (saying hello).', tip: 'Present progressive = estar + -ando / -iendo. Saludar -> saludando. Está needs the accent, because esta means "this".' },
+      { es: 'Está conociendo', en: 'He / she is meeting (someone)', tip: 'Conocer -> conociendo (-er verbs take -iendo). Conocer = to meet for the first time or to be familiar with. Está conociendo a mucha gente.' },
+      { es: 'Está haciendo un nuevo negocio o trato.', en: 'He / she is making a new business deal.', tip: 'Hacer -> haciendo. Hacer un trato = to make a deal. Negocio = business or deal. Both are masculine, so un nuevo negocio.' },
+      { es: 'discutir', en: 'to argue', tip: 'False friend: discutir means to argue, not to discuss. To discuss = hablar de or conversar sobre. Discutimos por dinero = we argued about money.' },
+      { es: 'debatir', en: 'to debate', tip: 'Regular -ir verb. Gerund: debatiendo. Debatir un tema = to debate a topic.' },
+      { es: 'Ellos están debatiendo en el podcast acerca de las redes sociales.', en: 'They are debating on the podcast about social media.', tip: 'Acerca de = about (same as sobre). Las redes sociales = social media, literally "social networks". Redes is feminine plural.' },
+      { es: 'aplaudiendo', en: 'clapping / applauding', tip: 'Gerund of aplaudir (-ir -> -iendo). Estamos aplaudiendo = we are clapping. Aplausos = applause.' },
+      { es: 'más adelante', en: 'later on / further ahead', tip: 'Más needs the accent (without it, mas means "but"). Lo vemos más adelante = we will see it later. Adelante alone = forward or come in.' },
+      { es: 'el traje', en: 'the suit', tip: 'Masculine. Un traje y una corbata. A swimsuit is el traje de baño. A woman\'s suit can also be el traje sastre.' },
+      { es: 'las corbatas', en: 'the ties (neckties)', tip: 'Feminine, even though ties are men\'s clothing: la corbata, las corbatas. Una corbata azul.' },
+    ]
   }
 }
 
