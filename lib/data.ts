@@ -877,6 +877,21 @@ export const DECKS: Record<string, Deck> = {
       { es: 'el traje', en: 'the suit', tip: 'Masculine. Un traje y una corbata. A swimsuit is el traje de baño. A woman\'s suit can also be el traje sastre.' },
       { es: 'las corbatas', en: 'the ties (neckties)', tip: 'Feminine, even though ties are men\'s clothing: la corbata, las corbatas. Una corbata azul.' },
     ]
+  },
+  vocab_clase_dic30: {
+    label: 'Vocab: Clase con Maricielo (30 dic)',
+    color: '#ec4899',
+    source: 'Preply lesson',
+    items: [
+      { es: 'Desde mi punto de vista...', en: 'From my point of view...', tip: 'Opens an opinion. Punto de vista is masculine and stays singular. Desde mi punto de vista, es una mala idea.' },
+      { es: 'No estoy del todo de acuerdo.', en: "I don't entirely agree.", tip: 'Polite disagreement. Del todo = completely, so "no ... del todo" = not completely. Estar de acuerdo = to agree (with estar and de).' },
+      { es: 'Depende de la situación.', en: 'It depends on the situation.', tip: 'Depender needs de: depende de + noun. Depende de ti, depende del precio. Note the accent on situación.' },
+      { es: 'Por un lado... Por otro lado...', en: 'On the one hand... On the other hand...', tip: 'Use it to give two sides. Por un lado quiero viajar, por otro lado necesito ahorrar. Lado is masculine, so un lado, otro lado.' },
+      { es: 'derogar', en: 'to repeal (a law)', tip: 'To officially cancel a law, regulation or rule so it is no longer in force. Use derogar, not repeler, for laws. El gobierno decidió derogar esa ley. Conditional: derogaría (Si yo fuera el alcalde, derogaría esa ley).' },
+      { es: 'repeler', en: 'to repel / to drive away', tip: 'To push something or someone away. Este producto repele los mosquitos. El ejército logró repeler el ataque. Su actitud repele a las personas. For a lawsuit, desestimar or rechazar una demanda is more common.' },
+      { es: 'la normativa', en: 'the regulation / the set of rules', tip: 'Feminine. El Congreso quiere derogar la nueva normativa. Norma = one rule, normativa = the rules as a whole.' },
+      { es: 'obsoleto / obsoleta', en: 'outdated / obsolete', tip: 'Agrees with the noun: las leyes obsoletas. Deberíamos derogar las leyes obsoletas (deberíamos = we should).' },
+    ]
   }
 }
 
