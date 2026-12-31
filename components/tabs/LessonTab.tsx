@@ -3,6 +3,7 @@ import { useState, useRef, useCallback } from 'react'
 import type { User } from '@supabase/supabase-js'
 import { DECKS } from '@/lib/data'
 import { createClient } from '@/lib/supabase'
+import { saveSession } from '@/lib/sync'
 
 function setupMediaSession(deckLabel: string, cardText: string, onStop: () => void) {
   if (typeof window === 'undefined' || !('mediaSession' in navigator)) return
@@ -137,12 +138,13 @@ export default function LessonTab({ user }: { user: User }) {
 
   async function saveProgress() {
     const today = new Date().toISOString().slice(0, 10)
-    await supabase.from('study_sessions').upsert({
+    // Queued in localStorage if offline, uploaded when the phone reconnects.
+    await saveSession(supabase, {
       user_id: user.id,
       date: today,
-      deck: deckKey,
+      deck: deckKey ?? '',
       cards_done: deck?.items.length ?? 0,
-    }, { onConflict: 'user_id,date,deck' })
+    })
   }
 
   if (!deckKey) {

@@ -1,21 +1,32 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import { createClient } from '@/lib/supabase'
+import { flushPending } from '@/lib/sync'
 import HomeTab from './tabs/HomeTab'
 import LessonTab from './tabs/LessonTab'
+import ListenTab from './tabs/ListenTab'
 import RolePlayTab from './tabs/RolePlayTab'
 import ProgressTab from './tabs/ProgressTab'
 
-type Tab = 'home' | 'lesson' | 'roleplay' | 'progress'
+type Tab = 'home' | 'lesson' | 'listen' | 'roleplay' | 'progress'
 
 export default function App({ user }: { user: User }) {
   const [tab, setTab] = useState<Tab>('home')
   const supabase = createClient()
 
+  // Upload any progress saved while offline, now and whenever the phone reconnects.
+  useEffect(() => {
+    const run = () => { flushPending(supabase, user.id) }
+    run()
+    window.addEventListener('online', run)
+    return () => window.removeEventListener('online', run)
+  }, [])
+
   const tabs: { id: Tab; label: string; icon: string }[] = [
     { id: 'home', label: 'Home', icon: '⌂' },
     { id: 'lesson', label: 'Lesson', icon: '📖' },
+    { id: 'listen', label: 'Listen', icon: '🎧' },
     { id: 'roleplay', label: 'Role Play', icon: '🎭' },
     { id: 'progress', label: 'Progress', icon: '📈' },
   ]
@@ -40,6 +51,7 @@ export default function App({ user }: { user: User }) {
       <div style={{ flex:1, overflow:'auto' }}>
         {tab === 'home' && <HomeTab user={user} setTab={setTab} />}
         {tab === 'lesson' && <LessonTab user={user} />}
+        {tab === 'listen' && <ListenTab user={user} />}
         {tab === 'roleplay' && <RolePlayTab user={user} />}
         {tab === 'progress' && <ProgressTab user={user} />}
       </div>
